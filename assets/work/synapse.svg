@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Synapse">
+  <defs>
+    <linearGradient id="g" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#141519"/>
+      <stop offset="1" stop-color="#0b0b0c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <g stroke="#c6cdd6" stroke-opacity="0.13" stroke-width="1.5">
+    <line x1="120" y1="180" x2="300" y2="120"/><line x1="120" y1="180" x2="280" y2="280"/>
+    <line x1="300" y1="120" x2="520" y2="200"/><line x1="280" y1="280" x2="520" y2="200"/>
+    <line x1="520" y1="200" x2="700" y2="150"/><line x1="520" y1="200" x2="680" y2="300"/>
+  </g>
+  <g fill="#c6cdd6" fill-opacity="0.22">
+    <circle cx="120" cy="180" r="7"/><circle cx="300" cy="120" r="7"/><circle cx="280" cy="280" r="7"/>
+    <circle cx="520" cy="200" r="8"/><circle cx="700" cy="150" r="7"/><circle cx="680" cy="300" r="7"/>
+  </g>
+  <text x="60" y="470" font-family="'Space Grotesk',system-ui,sans-serif" font-size="86" font-weight="700" letter-spacing="-3" fill="#f3f5f8">Synapse</text>
+  <text x="62" y="520" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="20" letter-spacing="3" fill="#a7adb6">WEBGL NEURAL NET</text>
+</svg>

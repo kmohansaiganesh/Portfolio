@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Trailhead">
+  <defs>
+    <linearGradient id="g" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#101216"/>
+      <stop offset="1" stop-color="#0b0b0c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <g fill="none" stroke="#c6cdd6" stroke-opacity="0.16" stroke-width="2">
+    <path d="M60 360 L200 300 L340 320 L480 220 L620 250 L760 150"/>
+  </g>
+  <g fill="#c6cdd6" fill-opacity="0.22">
+    <circle cx="200" cy="300" r="5"/><circle cx="340" cy="320" r="5"/>
+    <circle cx="480" cy="220" r="5"/><circle cx="620" cy="250" r="5"/>
+    <circle cx="760" cy="150" r="6"/>
+  </g>
+  <text x="60" y="470" font-family="'Space Grotesk',system-ui,sans-serif" font-size="82" font-weight="700" letter-spacing="-3" fill="#f3f5f8">Trailhead</text>
+  <text x="62" y="520" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="20" letter-spacing="3" fill="#a7adb6">HABIT TRACKER</text>
+</svg>
